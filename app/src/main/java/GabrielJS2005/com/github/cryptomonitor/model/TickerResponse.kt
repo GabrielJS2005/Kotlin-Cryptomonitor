@@ -1,5 +1,4 @@
-package GabrielJS2005.com.github.cryptomonitor.model
-
+package carreiras.com.github.cryptomonitor.model
 
 /**
  * Representa a resposta da API do Mercado Bitcoin para a consulta de ticker.

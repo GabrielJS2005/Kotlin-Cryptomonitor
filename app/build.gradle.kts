@@ -60,6 +60,7 @@ dependencies {
     // Retrofit
     implementation(libs.squareup.retrofit)
     implementation(libs.squareup.retrofit.gson)
+    implementation(libs.androidx.tracing.perfetto.handshake)
 
     // Testes
     testImplementation(libs.junit)

@@ -1,7 +1,8 @@
-package GabrielJS2005.com.github.cryptomonitor.service
+package carreiras.com.github.cryptomonitor.service
 
-import GabrielJS2005.com.github.cryptomonitor.model.TickerResponse
-import androidx.tracing.perfetto.handshake.protocol.Response
+import carreiras.com.github.cryptomonitor.model.TickerResponse
+import retrofit2.Response
+import retrofit2.http.GET
 
 /**
  * Interface de comunicação com a API pública do **Mercado Bitcoin**.
